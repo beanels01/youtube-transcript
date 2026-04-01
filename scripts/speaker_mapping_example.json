@@ -1,0 +1,122 @@
+{
+  "CXKiBIamLC4": {
+    "SPEAKER_00": "審判長",
+    "SPEAKER_01": "檢察官A（論告主述）",
+    "SPEAKER_02": "檢察官B（圖利罪論告）"
+  },
+  "0KeURwJSR_Q": {
+    "SPEAKER_00": "檢察官（論告主述）",
+    "SPEAKER_01": "審判長",
+    "SPEAKER_02": "檢察官B（收賄罪論告）",
+    "UNKNOWN": "旁聽/不明"
+  },
+  "9JyOZ5CWGz4": {
+    "SPEAKER_00": "審判長",
+    "SPEAKER_01": "檢察官A（工作簿論告）",
+    "SPEAKER_02": "檢察官B（應曉薇/吳順民論告）"
+  },
+  "IB49wmaJWtw": {
+    "SPEAKER_01": "檢察官（吳順民論告）",
+    "SPEAKER_02": "審判長",
+    "SPEAKER_03": "辯護人—柯文哲（鄭深元律師）",
+    "SPEAKER_05": "被告—柯文哲",
+    "UNKNOWN": "旁聽/不明"
+  },
+  "NDpqyQ8TlV0": {
+    "SPEAKER_00": "辯護人—柯文哲A",
+    "SPEAKER_01": "審判長",
+    "SPEAKER_02": "辯護人—柯文哲B（陸正義律師）",
+    "UNKNOWN": "旁聽/不明"
+  },
+  "sO8SNz7mXis": {
+    "SPEAKER_00": "被告—沈慶京",
+    "SPEAKER_01": "審判長",
+    "SPEAKER_02": "辯護人—沈慶京（廖蕙芳律師）",
+    "UNKNOWN": "旁聽/不明"
+  },
+  "X9M3axM1LIU": {
+    "SPEAKER_00": "辯護人—沈慶京A（蘇振雲律師）",
+    "SPEAKER_01": "辯護人—沈慶京B（徐律師）",
+    "SPEAKER_02": "審判長"
+  },
+  "Q2uHOiwtENo": {
+    "SPEAKER_00": "辯護人—張志澄（周生憲律師）",
+    "SPEAKER_01": "被告—張志澄",
+    "SPEAKER_02": "被告—吳順民",
+    "SPEAKER_03": "審判長（程序指揮）",
+    "SPEAKER_04": "審判長（主述）",
+    "SPEAKER_05": "辯護人—張志澄B（陳律師）",
+    "SPEAKER_06": "辯護人—吳順民（孫小平律師）",
+    "UNKNOWN": "旁聽/不明"
+  },
+  "NfrdKX5NBQc": {
+    "SPEAKER_00": "檢察官（彭振聲等論告）",
+    "SPEAKER_01": "辯護人—彭振聲A（鄭律師）",
+    "SPEAKER_02": "審判長",
+    "SPEAKER_03": "辯護人—彭振聲B",
+    "SPEAKER_04": "辯護人—彭振聲C（杜律師）",
+    "SPEAKER_05": "辯護人—彭振聲D（黃律師）",
+    "SPEAKER_06": "被告—彭振聲",
+    "SPEAKER_07": "審判長（程序指揮）",
+    "UNKNOWN": "旁聽/不明"
+  },
+  "7SD1Ue5QAiE": {
+    "SPEAKER_00": "被告—黃景茂（部分）",
+    "SPEAKER_01": "被告—黃景茂",
+    "SPEAKER_02": "辯護人—黃景茂A（許律師）",
+    "SPEAKER_03": "辯護人—黃景茂B",
+    "SPEAKER_04": "審判長",
+    "SPEAKER_05": "被告—邵琇珮（部分）",
+    "SPEAKER_06": "辯護人—黃景茂C（吳子森律師）",
+    "UNKNOWN": "旁聽/不明"
+  },
+  "DS56afN36A8": {
+    "SPEAKER_00": "被告—李文宗（部分）",
+    "SPEAKER_01": "審判長",
+    "SPEAKER_02": "審判長（程序指揮）",
+    "SPEAKER_03": "旁聽/不明",
+    "SPEAKER_04": "檢察官（侵占/政治獻金論告）",
+    "SPEAKER_05": "辯護人—李文宗",
+    "UNKNOWN": "旁聽/不明"
+  },
+  "JaMUi1QUmbg": {
+    "SPEAKER_00": "辯護人—柯文哲（收賄答辯）",
+    "SPEAKER_01": "審判長（程序指揮）",
+    "SPEAKER_02": "辯護人—李文宗B（唐律師）",
+    "SPEAKER_03": "審判長",
+    "SPEAKER_04": "辯護人—柯文哲B（徐世偉律師）",
+    "UNKNOWN": "旁聽/不明"
+  },
+  "xV6hqj2Ybds": {
+    "SPEAKER_00": "辯護人—柯文哲A（侵占/背信答辯）",
+    "SPEAKER_01": "辯護人—柯文哲B（陸正義律師）",
+    "SPEAKER_02": "被告—柯文哲（最後陳述）",
+    "SPEAKER_03": "審判長"
+  },
+  "koSUntQfpmY": {
+    "SPEAKER_00": "被告—應曉薇",
+    "SPEAKER_01": "被告—應曉薇（部分）",
+    "SPEAKER_02": "被告—應曉薇（情緒陳述）",
+    "SPEAKER_03": "辯護人—應曉薇（謝律師）",
+    "SPEAKER_04": "審判長",
+    "SPEAKER_05": "審判長（程序指揮）"
+  },
+  "HXqeVOdrDrs": {
+    "SPEAKER_00": "被告—應曉薇（補充）",
+    "SPEAKER_01": "辯護人—應曉薇B",
+    "SPEAKER_02": "審判長",
+    "SPEAKER_03": "辯護人—沈慶京（補充辯論）",
+    "SPEAKER_06": "檢察官（補充論告）",
+    "SPEAKER_07": "辯護人—應曉薇C（謝律師）",
+    "SPEAKER_08": "被告—吳順民（最後陳述）",
+    "SPEAKER_09": "被告—沈慶京（最後陳述）",
+    "SPEAKER_10": "辯護人—蕭友律師",
+    "SPEAKER_11": "辯護人—補充辯論",
+    "SPEAKER_12": "辯護人（補充證據）",
+    "SPEAKER_13": "辯護人（簡短回應）",
+    "UNKNOWN": "旁聽/不明"
+  },
+  "1NXVGenL8J8": {
+    "SPEAKER_00": "審判長（宣判）"
+  }
+}
